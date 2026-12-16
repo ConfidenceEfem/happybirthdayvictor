@@ -90,7 +90,8 @@ export default function ScrollScreen({ onRestart }) {
                 transition={{ delay: BASE + 0.8 + paragraphs.length * STEP, duration: 1 }}
               >
                 <p className="font-old italic text-[#5b3d1c]">{signoff}</p>
-                <p className="font-script text-4xl text-[#2a3f8f]">{CONFIG.sender}</p>
+                <p className="font-script text-4xl text-[#2a3f8f]">Okenna Chimgozirim Jacinta.</p>
+                <br/>
                 <div className="mx-auto mt-3 flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-[#7fb7ff] to-[#1f46c4] text-lg shadow-[0_4px_10px_rgba(0,0,0,0.45),inset_0_-3px_5px_rgba(0,0,60,0.4)]">
                   💙
                 </div>
