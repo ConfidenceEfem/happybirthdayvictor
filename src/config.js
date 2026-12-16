@@ -80,10 +80,9 @@ export const CONFIG = {
 
   // ── The birthday wish on the old scroll ────────────────────
   scroll: {
-    title: "Happy Birthday, Munchkin",
+    title:  "TO MY FAVOURITE PLOT TWIST ❤️",
     paragraphs: [
-    "TO MY FAVOURITE PLOT TWIST ❤️",
-
+  
 "Happy Birthday, Munchkinnn!!!! 😝😝❤️",
 
 "If someone had told me during that JAMB lesson almost three years ago that I'd eventually be writing a birthday letter to you as my boyfriend, I probably would have laughed and told them to keep dreaming 😂",
