@@ -230,8 +230,12 @@ export default function BirthdayScreen({ onYes }) {
 
       {/* BIG caption */}
       <h1 className="mt-6 text-center font-display font-black uppercase leading-[0.95] drop-shadow-[0_0_34px_rgba(60,120,255,0.75)]">
-        <Letters text="Happy Birthday" delay={0.5} className="text-[clamp(2rem,9.4vw,3.6rem)] tracking-wide" />
-        <br />
+<Letters
+  text="Happy Birthday"
+  delay={0.5}
+  className="text-[clamp(1.4rem,6.6vw,2.6rem)] tracking-normal whitespace-nowrap"
+/>  
+      <br />
         <Letters text={CONFIG.name} delay={1.2} className="mt-1 text-[clamp(2.8rem,15.5vw,6.5rem)] tracking-tight" />
       </h1>
 
